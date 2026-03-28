@@ -10,3 +10,5 @@ A set of resources for those wishing to oppose generative AI use.
 <img src="Content/Badge/NoAi-256x290px.svg" />
 
 <img src="Content/Badge/NoAi-128x145px.svg" />
+
+<img src="Content/Badge/NoAi-64x72px.svg" />
